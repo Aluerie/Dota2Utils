@@ -23,8 +23,8 @@ It doesn't matter if you don't own the emoticon pack.
 ## Table of Dota 2 Emoticons
 
 <table>
-    <tr><td>Last Updated</td><td>25/November/2026</td></tr>
-    <tr><td>Amount of emoticons listed</td><td>1970</td></tr>
+    <tr><td>Last Updated</td><td>07/December/2026</td></tr>
+    <tr><td>Amount of emoticons listed</td><td>1990</td></tr>
 </table>
 
 ## Default
@@ -169,7 +169,14 @@ It doesn't matter if you don't own the emoticon pack.
 | ![emoticon](./gifs/425.gif) |  | `:too_old:` | ![emoticon](./gifs/426.gif) |  | `:winner:` | ![emoticon](./gifs/427.gif) |  | `:troll_rage:` |
 | ![emoticon](./gifs/428.gif) |  | `:watchout:` | ![emoticon](./gifs/429.gif) |  | `:shout:` | ![emoticon](./gifs/430.gif) |  | `:jam_out:` |
 | ![emoticon](./gifs/431.gif) |  | `:cud:` | ![emoticon](./gifs/432.gif) |  | `:ill_have_that:` | ![emoticon](./gifs/433.gif) |  | `:slark_squint:` |
-| ![emoticon](./gifs/434.gif) |  | `:aegis_2026:` | ![emoticon](./gifs/435.gif) |  | `:jester:` |
+| ![emoticon](./gifs/434.gif) |  | `:aegis_2026:` | ![emoticon](./gifs/435.gif) |  | `:jester:` | ![emoticon](./gifs/436.gif) |  | `:dark_ringmaster:` |
+| ![emoticon](./gifs/437.gif) |  | `:quarry:` | ![emoticon](./gifs/438.gif) |  | `:big_smile:` | ![emoticon](./gifs/439.gif) |  | `:drink_oil:` |
+| ![emoticon](./gifs/440.gif) |  | `:skull:` | ![emoticon](./gifs/441.gif) |  | `:calavera:` | ![emoticon](./gifs/442.gif) |  | `:flower:` |
+| ![emoticon](./gifs/443.gif) |  | `:winkwonk:` | ![emoticon](./gifs/444.gif) |  | `:concern:` | ![emoticon](./gifs/445.gif) |  | `:hohohaha:` |
+| ![emoticon](./gifs/446.gif) |  | `:hide_the_pain:` | ![emoticon](./gifs/447.gif) |  | `:cogliacci:` | ![emoticon](./gifs/448.gif) |  | `:cogchamp:` |
+| ![emoticon](./gifs/449.gif) |  | `:cogslander:` | ![emoticon](./gifs/450.gif) |  | `:cogscream:` | ![emoticon](./gifs/451.gif) |  | `:cogseethe:` |
+| ![emoticon](./gifs/452.gif) |  | `:cognash:` | ![emoticon](./gifs/453.gif) |  | `:cogcool:` | ![emoticon](./gifs/454.gif) |  | `:cog67:` |
+| ![emoticon](./gifs/455.gif) |  | `:apexcog:` |
 
 ## Teams
 
