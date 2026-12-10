@@ -22,3 +22,20 @@ Put the popular skill order and talent picks into each hero guide as **hover tex
 - Data sources: D2PT (check if its hero pages have an ability/talent endpoint like `item-overview`), else Stratz (`heroStats` has ability and talent stats, and we already have a token and client).
 - First check that Dota really shows `ItemTooltips` text in the guide UI, how long it can be, and whether line breaks work.
 - Leave the guide's own ability build (`AbilityBuild`, if any) untouched.
+
+## 🔍 Dota Plus hero XP (research, parked)
+
+Goal: read the Dota Plus level/XP of every hero through steam.py, e.g. for a stats tool. Parked on 2026-12-10, because nothing simple gives it.
+
+What was checked:
+
+- **Login data (SO cache):** no hero XP. The only per-hero items are Hero Relics (item def_index 647: hero ID in attribute 428, relic counters in attributes 1-8 and 31-36), and only for heroes that have relics. Type 2010 objects are `CSODOTAPlayerChallenge` (Plus quests).
+- **Published GC requests:** none return XP for all heroes. `GetHeroStandings` has wins/averages only, `GetAllHeroProgress` is the All Hero Challenge, `HeroGlobalData` is global stats. The full per-hero list (`CMsgLobbyPlayerPlusSubscriptionData.hero_badges`) only goes from the GC to game servers.
+- **Profile featured heroes** (`ProfileResponse.featured_heroes[].plus_hero_xp`): always 0 now. `ProfileUpdate` (8270) answers success but doesn't change the heroes. Testing it reset the old profile's background item and hand-set featured heroes.
+- **Showcase** (`ClientToGCShowcaseGetUserData`, 8886): `CMsgShowcaseItem_Hero.Data.plus_hero_xp` exists but only for heroes placed in the Showcase. Not verified, because the Showcase had no heroes.
+
+If coming back:
+
+- Cheap: put a hero with known Plus level into the Showcase and read it.
+- Real answer: log the game's GC traffic with NetHook2 (SteamKit) while opening the hero grid, to find the request the client actually uses. Check that NetHook2 works with the 64-bit Steam client first.
+- Add any new GC messages through the fork's `scripts/update_dota2_protobufs.py`. Messages defined ad hoc in a script lost their fields when steam.py parsed them.
